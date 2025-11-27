@@ -1,0 +1,33 @@
+:root{
+  --color-background:#f0f0f0; --color-card:#7eb2e7; 
+  --color-primary:#000000; --color-darkcard:#105498;
+  --radius: 20px;--shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 24px;
+}
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-background);
+}
+
+.App-header{
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  margin-top: 30vh;
+  /* text-shadow: 2px 2px 4px rgba(0,0,0,0.3); */
+  font-weight: 600;
+  text-align: center;
+}
+
+.App-ending{
+  margin-top: 8px;
+  text-align: center;
+  font-size: 0.75rem;
+}

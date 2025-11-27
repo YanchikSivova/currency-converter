@@ -1,4 +1,5 @@
-# <center>Конвертер валют<center>
+<h1 align="center">Конвертер валют</h1>
+
 ![Главный экран](src/assets/screenshots/first-screen.png)
 
 Приложение использует **фиктивные** курсы валют, заданные в CurrencyConverter.jsx (за основную валюту взят USD)
@@ -11,7 +12,8 @@ const exchangeRates = {
 };
 ```
 
-## <center>Работа приложения<center>
+<h2 align='center'>Работа приложения</h2>
+
 Пользователь вводит сумму и выбирает валюту (по умолчанию доллар (USD)). Функция `convertCurrency` переводит введенное значение сначала в Доллар(USD), затем в заданную для перевода валюту (по умолчанию Евро(EUR)).
 
 ![корвертация долларов в евро](src/assets/screenshots/second-screen.png)
@@ -31,4 +33,4 @@ const exchangeRates = {
 git clone https://github.com/YanchikSivova/currency-converter.git
 ```
 ---
-<center>Made by YanchikSivova</center>
+<p align='center'>Made by YanchikSivova💋</p>

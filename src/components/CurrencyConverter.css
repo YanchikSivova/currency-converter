@@ -1,10 +1,9 @@
 .currency-converter {
-    width: fit-content;
     padding: 20px 40px;
     /* background-color: var(--color-card); */
     background: linear-gradient(45deg, var(--color-card) 0%, var(--color-darkcard) 100%);
     border-radius: var(--radius);
-    margin: 0 auto;
+    margin: 0 max(16px, calc((100vw - 1200px)/2));
     display:flex;
     justify-content: space-between;
     max-width: 1200px;
@@ -39,6 +38,8 @@
     padding: 8px;
     width: 400px;
     border: none;
+    height: 48px;
+    background-color: white;
 }
 
 .swap-button{
@@ -51,11 +52,35 @@
     color: white;
 }
 
-
 .amount{
     display: inline-block;
     background-color: white;
     border-radius: var(--radius);
     padding: 8px;
     width: 400px;
+}
+
+@media(max-width:1130px){
+    .currency-converter{
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        max-width: 90vw;
+        margin: 0 auto;
+    }
+    .to-currency{
+        flex-direction: row-reverse;
+    }
+}
+
+@media(max-width:600px){
+    .amount-input input, 
+    .amount{
+        width: clamp(100px, 60vw, 400px);
+    }
+
+    .amount-input input{
+        height: 40px;
+    }
+
 }

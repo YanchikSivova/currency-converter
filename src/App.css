@@ -31,3 +31,12 @@ body{
   text-align: center;
   font-size: 0.75rem;
 }
+
+@media(max-width:600px){
+  *{
+    font-size: 18px;
+  }
+  .App-header{
+    font-size: 1.75rem;
+  }
+}
